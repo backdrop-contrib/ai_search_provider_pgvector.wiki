@@ -1,5 +1,3 @@
-## AI Search Provider pgvector
-
 Store AI Search embeddings in PostgreSQL using the pgvector extension. Backdrop connects to PostgreSQL for vector search while its site database can stay on MySQL or MariaDB.
 
 ## Requirements and setup
